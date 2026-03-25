@@ -1,4 +1,4 @@
-# 👋 Hola, soy Juan Ramirez
+# 👋 Hola, soy Juan Jose Ramirez
 
 ## 🚀 Sobre mí
 Soy un desarrollador apasionado por la tecnología y la creación de soluciones digitales. Me interesa aprender constantemente y mejorar mis habilidades en programación, desarrollo de software y herramientas tecnológicas.
@@ -25,9 +25,8 @@ Soy un desarrollador apasionado por la tecnología y la creación de soluciones 
 Me dedico a desarrollar proyectos tecnológicos, como páginas web y soluciones básicas de software. Me enfoco en escribir código limpio, funcional y en constante mejora.
 
 ## 📫 Contacto
-- Email: tuemail@example.com  
-- LinkedIn: tu-linkedin  
-- Portafolio: tu-portfolio  
+- Email: juanjo030310@gmail.com 
+
 
 ---
 
